@@ -1,0 +1,16 @@
+<main class="chat-box">
+    <section class="chat-container">
+        <div class="input-container">
+            <app-inputs
+                placeholder="Type your message..."
+                (onMessage)="MessageEvent($event)"
+            ></app-inputs>
+        </div>
+    </section>
+    <section class="message-container">
+      <app-messages
+        *ngFor="let message of messages"
+        [message]="message"
+      ></app-messages>
+    </section>
+</main>

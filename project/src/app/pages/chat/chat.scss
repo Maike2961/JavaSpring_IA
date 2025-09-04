@@ -1,0 +1,17 @@
+.chat-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.input-container{
+    width: 80%;
+}
+
+.message-container{
+  margin-top: 3rem;
+  padding: 1rem .4rem ;
+  overflow-y: auto;
+}
