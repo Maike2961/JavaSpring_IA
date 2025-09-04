@@ -1,0 +1,33 @@
+.message-wrapper{
+  display: flex;
+  width: 100%;
+  margin-bottom: .8rem;
+
+  &.user{
+    justify-content: flex-end;
+
+    .message-bubble{
+      background-color: #4d2744;
+      color: white;
+      border-radius: 16px 16px 0 16px;
+    }
+  }
+
+  &.bot{
+    justify-content: flex-start;
+
+    .message-bubble{
+      background-color: gray;
+      color: black;
+      border-radius: 16px 16px 16px 0;
+    }
+  }
+
+}
+
+.message-bubble{
+  max-width: 60%;
+  padding: 0.90rem 0.80rem;
+  font-size: 12pt;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
