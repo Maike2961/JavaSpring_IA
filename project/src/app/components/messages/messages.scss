@@ -17,8 +17,8 @@
     justify-content: flex-start;
 
     .message-bubble{
-      background-color: gray;
-      color: black;
+      background-color: rgb(100, 94, 94);
+      color: white;
       border-radius: 16px 16px 16px 0;
     }
   }
@@ -30,4 +30,14 @@
   padding: 0.90rem 0.80rem;
   font-size: 12pt;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  span{
+    font-weight: bold;
+    font-size: 14pt;
+    text-transform: capitalize;
+  }
+
+  p{
+    padding: .5rem 0;
+  }
 }

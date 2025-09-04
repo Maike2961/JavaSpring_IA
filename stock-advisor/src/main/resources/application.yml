@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: stock-advisor
+
+stock:
+  api:
+    key: "${API_STOCK}"
+
+logging:
+  level:
+    dev:
+      langchain4j: DEBUG
+    ai4j:
+      gemini4j: DEBUG
